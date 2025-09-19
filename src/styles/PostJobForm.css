@@ -1,0 +1,87 @@
+/* /src/components/client/PostJobForm.css
+
+.post-job-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .post-job-form input,
+  .post-job-form textarea,
+  .post-job-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+  }
+   */
+
+   .post-job-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .post-job-form input,
+  .post-job-form textarea,
+  .post-job-form select {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .skills-input-wrapper {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .skills-input-wrapper input {
+    flex: 1;
+  }
+  
+  .skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .tag {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 14px;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .form-actions button {
+    flex: 1;
+    padding: 10px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .form-actions button[type="button"] {
+    background-color: #6c757d;
+  }
+  

@@ -1,0 +1,15 @@
+.worker-findjobs-container {
+    padding: 2rem;
+    background: #f9f9f9;
+  }
+  
+  .worker-findjobs-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .worker-findjobs-container p {
+    color: #555;
+  }
+  

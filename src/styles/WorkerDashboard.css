@@ -1,0 +1,61 @@
+/* 
+.worker-dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f3f4f6;
+  }
+  
+  /* Sidebar is already styled via Sidebar.css */
+/*   
+  /* Main content area */
+  /* .worker-main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    padding: 1rem 2rem;
+  }
+  
+  /* Page switcher tab content (tabbed pages like FindJobs, JobSync, Bookings) */
+  /* .worker-tab-content {
+    flex-grow: 1;
+    margin-top: 1rem;
+  }
+  
+  /* Responsive adjustments */
+  /* @media (max-width: 768px) {
+    .worker-main-content {
+      padding: 1rem;
+    }
+   */
+    /* .worker-tab-content {
+      margin-top: 0.5rem;
+    }
+  }
+    */
+    /* -------- Worker Dashboard Layout -------- */
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f6fa;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .dashboard-content {
+    flex-grow: 1;
+    padding: 24px;
+    background-color: #ffffff;
+    overflow-y: auto;
+  }
+  
+  /* Responsive Layout */
+  @media (max-width: 768px) {
+    .dashboard-wrapper {
+      flex-direction: column;
+    }
+  
+    .dashboard-content {
+      padding: 16px;
+    }
+  }
+  

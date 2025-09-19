@@ -1,0 +1,16 @@
+.dashboard-header {
+    padding: 1rem 2rem;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1f2937;
+  }
+  
+  @media (max-width: 768px) {
+    .dashboard-header {
+      font-size: 1.2rem;
+      padding: 1rem;
+    }
+  }
+  

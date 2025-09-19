@@ -1,0 +1,51 @@
+.client-booking-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    padding: 1.5rem;
+    transition: all 0.3s ease-in-out;
+    border-left: 5px solid #5c7cfa;
+  }
+  
+  .client-booking-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  }
+  
+  .booking-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .booking-card-header h3 {
+    font-size: 1.3rem;
+    color: #333;
+    margin: 0;
+  }
+  
+  .badge {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 12px;
+    color: white;
+    text-transform: uppercase;
+  }
+  
+  .badge.direct {
+    background-color: #38bdf8; /* sky blue */
+  }
+  
+  .badge.application {
+    background-color: #f97316; /* orange */
+  }
+  
+  .booking-details {
+    margin-top: 1rem;
+    color: #555;
+  }
+  
+  .booking-details p {
+    margin: 0.5rem 0;
+  }
+  

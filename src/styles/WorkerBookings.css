@@ -1,0 +1,24 @@
+.worker-bookings-container {
+    padding: 2rem;
+    background: #f9f9f9;
+  }
+  
+  .worker-bookings-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .worker-booking-card {
+    background: #fff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  }
+  
+  .worker-booking-card p {
+    margin: 0.2rem 0;
+    color: #555;
+  }
+  
